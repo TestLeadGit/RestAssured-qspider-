@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-05-23T22:08:06 IST" name="Default suite" finished-at="2025-05-23T22:08:28 IST" duration-ms="22325">
+    <groups>
+    </groups>
+    <test started-at="2025-05-23T22:08:06 IST" name="Default test" finished-at="2025-05-23T22:08:28 IST" duration-ms="22325">
+      <class name="Shoppersstack.Shopper_Profile">
+        <test-method signature="Register()[pri:0, instance:Shoppersstack.Shopper_Profile@38425407]" started-at="2025-05-23T22:08:06 IST" name="Register" finished-at="2025-05-23T22:08:17 IST" duration-ms="11769" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Register -->
+        <test-method signature="Login()[pri:1, instance:Shoppersstack.Shopper_Profile@38425407]" started-at="2025-05-23T22:08:17 IST" name="Login" finished-at="2025-05-23T22:08:20 IST" depends-on-methods="Shoppersstack.Shopper_Profile.Register" duration-ms="2197" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method signature="Update()[pri:2, instance:Shoppersstack.Shopper_Profile@38425407]" started-at="2025-05-23T22:08:20 IST" name="Update" finished-at="2025-05-23T22:08:21 IST" duration-ms="1562" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Update -->
+        <test-method signature="Get()[pri:3, instance:Shoppersstack.Shopper_Profile@38425407]" started-at="2025-05-23T22:08:21 IST" name="Get" finished-at="2025-05-23T22:08:23 IST" duration-ms="1880" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Get -->
+        <test-method signature="Forgot()[pri:4, instance:Shoppersstack.Shopper_Profile@38425407]" started-at="2025-05-23T22:08:23 IST" name="Forgot" finished-at="2025-05-23T22:08:26 IST" duration-ms="2685" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Forgot -->
+        <test-method signature="Reset()[pri:5, instance:Shoppersstack.Shopper_Profile@38425407]" started-at="2025-05-23T22:08:26 IST" name="Reset" finished-at="2025-05-23T22:08:28 IST" duration-ms="1995" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Reset -->
+      </class> <!-- Shoppersstack.Shopper_Profile -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
